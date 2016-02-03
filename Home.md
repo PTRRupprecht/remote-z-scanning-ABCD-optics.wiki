@@ -15,9 +15,7 @@ lens (L 2 ’), f 2 ’ needs to be at least 75 mm. The total length of the ZSU 
  0.8 m, which is difficult to accommodate in practice.
 
 Supplementary Information 2 | Linear optics analysis of configuration 1 (single‐lens ZSU). We introduce 
-the Rayleigh length z_R = pi*w^2/lambda, the complex beam parameter  
-	
-, which can also be 
+the Rayleigh length z_R = pi*w^2/lambda, the complex beam parameter  ![Test](https://github.com/PTRRupprecht/ROIanalysis/blob/master/pictures/Untitled.png), which can also be 
 	
 , the propagation scheme for Gaussian beams 
 written as 
